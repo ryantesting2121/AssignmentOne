@@ -1,0 +1,10 @@
+Following libraries below and their corresponding hiearchy:
+
+import pandas 
+from sklearn.pipeline import Pipeline
+from sklearn.feature_extraction.text import TfidfVectorizer
+from sklearn.naive_bayes import MultinomialNB
+import joblib
+import streamlit 
+import joblib
+import numpy 
